@@ -1,0 +1,16 @@
+name: Prince Python Workflow
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Action 1 - Say Hello
+        run: echo "Starting the automated workflow for Prince..."
+
+      - name: Action 2 - Check Python Version
+        run: python --version
